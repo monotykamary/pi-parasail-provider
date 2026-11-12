@@ -1,1 +1,68 @@
-{}
+{
+  "parasail-deepseek-v41-flash-p2p": {
+    "id": "parasail-deepseek-v41-flash-p2p",
+    "name": "Deepseek V41 Flash P2p",
+    "reasoning": false,
+    "input": [
+      "text"
+    ],
+    "cost": {
+      "input": 0,
+      "output": 0,
+      "cacheRead": 0,
+      "cacheWrite": 0
+    },
+    "contextWindow": 1048576,
+    "maxTokens": 16384,
+    "compat": {
+      "maxTokensField": "max_completion_tokens",
+      "supportsDeveloperRole": false,
+      "supportsStore": false
+    },
+    "deprecatedAt": "2026-11-12T07:00:10.682Z"
+  },
+  "parasail-glm-53-flash-h200-hongbo-1106": {
+    "id": "parasail-glm-53-flash-h200-hongbo-1106",
+    "name": "Glm 53 Flash H200 Hongbo 1106",
+    "reasoning": false,
+    "input": [
+      "text"
+    ],
+    "cost": {
+      "input": 0,
+      "output": 0,
+      "cacheRead": 0,
+      "cacheWrite": 0
+    },
+    "contextWindow": 1048576,
+    "maxTokens": 16384,
+    "compat": {
+      "maxTokensField": "max_completion_tokens",
+      "supportsDeveloperRole": false,
+      "supportsStore": false
+    },
+    "deprecatedAt": "2026-11-12T07:00:10.682Z"
+  },
+  "parasail-kimi-k3-p2p": {
+    "id": "parasail-kimi-k3-p2p",
+    "name": "Kimi K3 P2p",
+    "reasoning": false,
+    "input": [
+      "text"
+    ],
+    "cost": {
+      "input": 0,
+      "output": 0,
+      "cacheRead": 0,
+      "cacheWrite": 0
+    },
+    "contextWindow": 1048576,
+    "maxTokens": 16384,
+    "compat": {
+      "maxTokensField": "max_completion_tokens",
+      "supportsDeveloperRole": false,
+      "supportsStore": false
+    },
+    "deprecatedAt": "2026-11-12T07:00:10.682Z"
+  }
+}
