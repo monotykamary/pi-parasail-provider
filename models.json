@@ -454,6 +454,27 @@
     }
   },
   {
+    "id": "parasail-kimi-k3-fast",
+    "name": "Kimi K3 Fast",
+    "reasoning": false,
+    "input": [
+      "text"
+    ],
+    "cost": {
+      "input": 4.5,
+      "output": 22.5,
+      "cacheRead": 0.45,
+      "cacheWrite": 0
+    },
+    "contextWindow": 1048576,
+    "maxTokens": 16384,
+    "compat": {
+      "maxTokensField": "max_completion_tokens",
+      "supportsDeveloperRole": false,
+      "supportsStore": false
+    }
+  },
+  {
     "id": "parasail-kimi-k31-pro",
     "name": "Kimi K31 Pro",
     "reasoning": false,
@@ -551,27 +572,6 @@
       "cacheWrite": 0
     },
     "contextWindow": 1024000,
-    "maxTokens": 16384,
-    "compat": {
-      "maxTokensField": "max_completion_tokens",
-      "supportsDeveloperRole": false,
-      "supportsStore": false
-    }
-  },
-  {
-    "id": "parasail-kimi-k3-fast",
-    "name": "Kimi K3 Fast",
-    "reasoning": false,
-    "input": [
-      "text"
-    ],
-    "cost": {
-      "input": 4.5,
-      "output": 22.5,
-      "cacheRead": 0.45,
-      "cacheWrite": 0
-    },
-    "contextWindow": 1000000,
     "maxTokens": 16384,
     "compat": {
       "maxTokensField": "max_completion_tokens",
