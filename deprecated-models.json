@@ -64,5 +64,28 @@
       "supportsStore": false
     },
     "deprecatedAt": "2026-11-12T07:00:10.682Z"
+  },
+  "parasail-qwen3p6-35b-a3b": {
+    "id": "parasail-qwen3p6-35b-a3b",
+    "name": "Qwen 3.6 35B (A3B)",
+    "reasoning": true,
+    "input": [
+      "text"
+    ],
+    "cost": {
+      "input": 0.1,
+      "output": 0.9,
+      "cacheRead": 0.025,
+      "cacheWrite": 0
+    },
+    "contextWindow": 262144,
+    "maxTokens": 32768,
+    "compat": {
+      "thinkingFormat": "qwen",
+      "maxTokensField": "max_completion_tokens",
+      "supportsDeveloperRole": false,
+      "supportsStore": false
+    },
+    "deprecatedAt": "2026-11-23T07:22:59.072Z"
   }
 }

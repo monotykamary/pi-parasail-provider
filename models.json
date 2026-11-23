@@ -89,28 +89,6 @@
     }
   },
   {
-    "id": "parasail-qwen3p6-35b-a3b",
-    "name": "Qwen 3.6 35B (A3B)",
-    "reasoning": true,
-    "input": [
-      "text"
-    ],
-    "cost": {
-      "input": 0.1,
-      "output": 0.9,
-      "cacheRead": 0.025,
-      "cacheWrite": 0
-    },
-    "contextWindow": 262144,
-    "maxTokens": 32768,
-    "compat": {
-      "thinkingFormat": "qwen",
-      "maxTokensField": "max_completion_tokens",
-      "supportsDeveloperRole": false,
-      "supportsStore": false
-    }
-  },
-  {
     "id": "parasail-qwen3-coder-next",
     "name": "Qwen3 Coder Next",
     "reasoning": true,
