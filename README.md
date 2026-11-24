@@ -93,7 +93,6 @@ Get your API key at [parasail.io](https://parasail.io/).
 | GPT-OSS 120B | 131K | ✅ | Text | 16K | $0.10 | $0.75 | $0.06 |
 | GPT-OSS 20B | 131K | ✅ | Text | 16K | $0.03 | $0.15 | $0.02 |
 | Kimi K2.6 | 262K | ✅ | Text + Image | 16K | $0.75 | $3.50 | $0.16 |
-| Kimi K3 | 1M | ✅ | Text + Image | 16K | $3.00 | $15.00 | $0.30 |
 | Kimi K3 Fast | 1M | ✅ | Text + Image | 16K | $4.50 | $22.50 | $0.45 |
 | Kimi K31 Pro | 1M | ❌ | Text | 16K | $2.00 | $10.00 | $0.20 |
 | Llama 3.3 70B | 131K | ❌ | Text | 16K | $0.22 | $0.50 | $0.11 |
@@ -115,6 +114,7 @@ Get your API key at [parasail.io](https://parasail.io/).
 | Qwen3-VL 8B | 262K | ✅ | Text + Image | 8K | $0.25 | $0.75 | $0.12 |
 | Qwen35 9b | 262K | ❌ | Text | 16K | $0.10 | $0.25 | — |
 | Qwen38 27b | 262K | ❌ | Text | 16K | $0.24 | $2.20 | $0.05 |
+| Qwen3p6 35b A3b | 262K | ❌ | Text + Image | 16K | $0.10 | $0.90 | $0.03 |
 | Sao10kl3 Lunaris 8b | 8K | ❌ | Text | 16K | $0.04 | $0.05 | — |
 | Skyfall 36b V2 Fp8 | 33K | ❌ | Text | 16K | $0.55 | $0.80 | $0.25 |
 | Unslopnemo 12b | 1M | ❌ | Text | 16K | $0.40 | $0.40 | — |
