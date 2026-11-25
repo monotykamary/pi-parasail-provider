@@ -93,6 +93,7 @@ Get your API key at [parasail.io](https://parasail.io/).
 | GPT-OSS 120B | 131K | ✅ | Text | 16K | $0.10 | $0.75 | $0.06 |
 | GPT-OSS 20B | 131K | ✅ | Text | 16K | $0.03 | $0.15 | $0.02 |
 | Kimi K2.6 | 262K | ✅ | Text + Image | 16K | $0.75 | $3.50 | $0.16 |
+| Kimi K3 | 1M | ✅ | Text + Image | 16K | $3.00 | $15.00 | $0.30 |
 | Kimi K3 Fast | 1M | ✅ | Text + Image | 16K | $4.50 | $22.50 | $0.45 |
 | Kimi K31 Pro | 1M | ❌ | Text | 16K | $2.00 | $10.00 | $0.20 |
 | Llama 3.3 70B | 131K | ❌ | Text | 16K | $0.22 | $0.50 | $0.11 |
