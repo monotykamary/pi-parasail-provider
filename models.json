@@ -432,6 +432,27 @@
     }
   },
   {
+    "id": "parasail-kimi-k3-canary-hongbo",
+    "name": "Kimi K3 Canary Hongbo",
+    "reasoning": false,
+    "input": [
+      "text"
+    ],
+    "cost": {
+      "input": 0,
+      "output": 0,
+      "cacheRead": 0,
+      "cacheWrite": 0
+    },
+    "contextWindow": 1048576,
+    "maxTokens": 16384,
+    "compat": {
+      "maxTokensField": "max_completion_tokens",
+      "supportsDeveloperRole": false,
+      "supportsStore": false
+    }
+  },
+  {
     "id": "parasail-kimi-k3-fast",
     "name": "Kimi K3 Fast",
     "reasoning": false,
@@ -463,6 +484,27 @@
       "input": 2,
       "output": 10,
       "cacheRead": 0.2,
+      "cacheWrite": 0
+    },
+    "contextWindow": 1048576,
+    "maxTokens": 16384,
+    "compat": {
+      "maxTokensField": "max_completion_tokens",
+      "supportsDeveloperRole": false,
+      "supportsStore": false
+    }
+  },
+  {
+    "id": "parasail-kimi-k31-pro-lmc-twin-hongbo",
+    "name": "Kimi K31 Pro Lmc Twin Hongbo",
+    "reasoning": false,
+    "input": [
+      "text"
+    ],
+    "cost": {
+      "input": 0,
+      "output": 0,
+      "cacheRead": 0,
       "cacheWrite": 0
     },
     "contextWindow": 1048576,
