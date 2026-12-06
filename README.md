@@ -97,7 +97,6 @@ Get your API key at [parasail.io](https://parasail.io/).
 | Kimi K3 Canary Hongbo | 1M | ❌ | Text | 16K | — | — | — |
 | Kimi K3 Fast | 1M | ✅ | Text + Image | 16K | $4.50 | $22.50 | $0.45 |
 | Kimi K31 Pro | 1M | ❌ | Text | 16K | $2.00 | $10.00 | $0.20 |
-| Kimi K31 Pro Lmc Twin Hongbo | 1M | ❌ | Text | 16K | — | — | — |
 | Llama 3.3 70B | 131K | ❌ | Text | 16K | $0.22 | $0.50 | $0.11 |
 | Llama 32 3b Instruct | 131K | ❌ | Text | 16K | $0.05 | $0.33 | — |
 | Llama 4 Maverick 17B-128E | 524K | ❌ | Text + Image | 16K | $0.35 | $1.00 | $0.17 |

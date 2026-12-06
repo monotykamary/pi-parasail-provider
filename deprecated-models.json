@@ -1,1 +1,24 @@
-{}
+{
+  "parasail-kimi-k31-pro-lmc-twin-hongbo": {
+    "id": "parasail-kimi-k31-pro-lmc-twin-hongbo",
+    "name": "Kimi K31 Pro Lmc Twin Hongbo",
+    "reasoning": false,
+    "input": [
+      "text"
+    ],
+    "cost": {
+      "input": 0,
+      "output": 0,
+      "cacheRead": 0,
+      "cacheWrite": 0
+    },
+    "contextWindow": 1048576,
+    "maxTokens": 16384,
+    "compat": {
+      "maxTokensField": "max_completion_tokens",
+      "supportsDeveloperRole": false,
+      "supportsStore": false
+    },
+    "deprecatedAt": "2026-12-06T07:17:46.490Z"
+  }
+}
