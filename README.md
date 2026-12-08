@@ -71,54 +71,13 @@ Get your API key at [parasail.io](https://parasail.io/).
 
 | Model | Context | Reasoning | Input | Max Output | Input $/M | Output $/M | Cache $/M |
 |-------|---------|-----------|-------|------------|-----------|------------|-----------|
-| Cope B S1 | 262K | ❌ | Text | 16K | — | — | — |
-| Cydonia 24B v4.1 | 131K | ❌ | Text | 16K | $0.30 | $0.50 | $0.15 |
-| DeepSeek V4 Flash | 1M | ✅ | Text | 384K | $0.14 | $0.28 | $0.07 |
-| Deepseek V4 Flash 0731 | 1M | ✅ | Text | 16K | $0.14 | $0.28 | $0.05 |
 | Deepseek V4 Pro 0813 | 1M | ❌ | Text | 16K | $1.32 | $3.96 | $0.04 |
-| Deepseek V4 Pro 0813 Fast | 1M | ❌ | Text | 16K | $1.98 | $5.94 | $0.07 |
-| Deepseek V41 Flash | 1M | ❌ | Text | 16K | $0.30 | $1.20 | $0.01 |
 | Deepseek V41 Flash 1017 | 1M | ❌ | Text | 16K | $0.30 | $1.20 | $0.01 |
-| Deepseek V41 Flash Fast | 1M | ❌ | Text | 16K | $0.45 | $1.80 | $0.01 |
-| Gemma 3 27B | 131K | ❌ | Text + Image | 16K | $0.08 | $0.45 | $0.04 |
-| Gemma 4 26B (A4B) | 262K | ✅ | Text + Image | 16K | $0.13 | $0.40 | $0.05 |
-| Gemma 4 31B | 262K | ✅ | Text + Image | 16K | $0.15 | $0.40 | $0.06 |
-| Glm 52 | 262K | ✅ | Text | 16K | $1.40 | $4.40 | $0.26 |
-| Glm 53 | 1M | ❌ | Text | 16K | $1.40 | $4.40 | $0.26 |
-| Glm 53 Fast | 1M | ❌ | Text | 16K | $2.10 | $6.60 | $0.26 |
 | Glm 53 Flash | 1M | ❌ | Text | 16K | $0.15 | $0.50 | $0.03 |
-| Glm 53 Flash Fast | 1M | ❌ | Text | 16K | $0.19 | $0.63 | $0.04 |
-| Googlegemma 3 4b It | 131K | ❌ | Text | 16K | $0.04 | $0.05 | $0.02 |
-| Gpt Oss 120b Fast | 131K | ✅ | Text | 16K | $0.15 | $0.75 | — |
-| GPT-OSS 120B | 131K | ✅ | Text | 16K | $0.10 | $0.75 | $0.06 |
-| GPT-OSS 20B | 131K | ✅ | Text | 16K | $0.03 | $0.15 | $0.02 |
 | Kimi K2.6 | 262K | ✅ | Text + Image | 16K | $0.75 | $3.50 | $0.16 |
 | Kimi K3 | 1M | ✅ | Text + Image | 16K | $3.00 | $15.00 | $0.30 |
-| Kimi K3 Fast | 1M | ✅ | Text + Image | 16K | $4.50 | $22.50 | $0.45 |
 | Kimi K31 Pro | 1M | ❌ | Text | 16K | $2.00 | $10.00 | $0.20 |
-| Llama 3.3 70B | 131K | ❌ | Text | 16K | $0.22 | $0.50 | $0.11 |
-| Llama 32 3b Instruct | 131K | ❌ | Text | 16K | $0.05 | $0.33 | — |
-| Llama 4 Maverick 17B-128E | 524K | ❌ | Text + Image | 16K | $0.35 | $1.00 | $0.17 |
-| Minimax M3 | 1M | ✅ | Text + Image | 16K | $0.30 | $1.20 | $0.06 |
-| Minimax M3 Fast | 1M | ❌ | Text | 16K | $0.45 | $1.80 | $0.09 |
 | Minimax M31 Flash | 1M | ❌ | Text | 16K | $0.15 | $0.60 | $0.01 |
-| Mistral Small 32 24b | 131K | ❌ | Text | 16K | $0.09 | $0.30 | $0.05 |
-| Mistralaimistral Nemo | 131K | ❌ | Text | 16K | $0.03 | $0.03 | — |
-| Mythomax 13b | 4K | ❌ | Text | 16K | $0.08 | $0.11 | — |
-| Qwen 3.5 35B (A3B) | 262K | ✅ | Text + Image | 33K | $0.15 | $1.00 | $0.05 |
-| Qwen 3.5 397B (A17B) | 262K | ✅ | Text + Image | 33K | $0.50 | $3.60 | $0.30 |
-| Qwen2.5-VL 72B | 128K | ❌ | Text + Image | 8K | $0.80 | $1.00 | $0.40 |
-| Qwen3 235B (A22B) | 131K | ✅ | Text | 33K | $0.14 | $0.80 | $0.05 |
-| Qwen3 Coder Next | 262K | ✅ | Text | 33K | $0.12 | $0.80 | $0.07 |
-| Qwen3 Next 80B (A3B) | 262K | ✅ | Text | 33K | $0.10 | $1.10 | $0.07 |
-| Qwen3-VL 235B (A22B) | 131K | ✅ | Text + Image | 33K | $0.21 | $1.90 | $0.10 |
-| Qwen3-VL 8B | 262K | ✅ | Text + Image | 8K | $0.25 | $0.75 | $0.12 |
-| Qwen35 9b | 262K | ❌ | Text | 16K | $0.10 | $0.25 | — |
-| Qwen38 27b | 262K | ❌ | Text | 16K | $0.24 | $2.20 | $0.05 |
-| Qwen3p6 35b A3b | 262K | ❌ | Text + Image | 16K | $0.10 | $0.90 | $0.03 |
-| Sao10kl3 Lunaris 8b | 8K | ❌ | Text | 16K | $0.04 | $0.05 | — |
-| Skyfall 36b V2 Fp8 | 33K | ❌ | Text | 16K | $0.55 | $0.80 | $0.25 |
-| Unslopnemo 12b | 1M | ❌ | Text | 16K | $0.40 | $0.40 | — |
 
 *Pricing fetched live from [Parasail's pricing API](https://www.saas.parasail.io/api/v1/prices/serverlessEndpoints). Prices are per million tokens and subject to change.*
 
