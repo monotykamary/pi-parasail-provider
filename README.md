@@ -78,6 +78,7 @@ Get your API key at [parasail.io](https://parasail.io/).
 | Kimi K3 | 1M | ✅ | Text + Image | 16K | $3.00 | $15.00 | $0.30 |
 | Kimi K31 Pro | 1M | ❌ | Text | 16K | $2.00 | $10.00 | $0.20 |
 | Minimax M31 Flash | 1M | ❌ | Text | 16K | $0.15 | $0.60 | $0.01 |
+| Qwen3p6 35b A3b | 262K | ❌ | Text + Image | 16K | $0.10 | $0.90 | $0.03 |
 
 *Pricing fetched live from [Parasail's pricing API](https://www.saas.parasail.io/api/v1/prices/serverlessEndpoints). Prices are per million tokens and subject to change.*
 

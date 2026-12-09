@@ -630,28 +630,6 @@
     },
     "deprecatedAt": "2026-12-08T10:49:01.080Z"
   },
-  "parasail-qwen3p6-35b-a3b": {
-    "id": "parasail-qwen3p6-35b-a3b",
-    "name": "Qwen3p6 35b A3b",
-    "reasoning": false,
-    "input": [
-      "text"
-    ],
-    "cost": {
-      "input": 0.1,
-      "output": 0.9,
-      "cacheRead": 0.025,
-      "cacheWrite": 0
-    },
-    "contextWindow": 262144,
-    "maxTokens": 16384,
-    "compat": {
-      "maxTokensField": "max_completion_tokens",
-      "supportsDeveloperRole": false,
-      "supportsStore": false
-    },
-    "deprecatedAt": "2026-12-08T10:49:01.080Z"
-  },
   "parasail-cydonia-24-v41": {
     "id": "parasail-cydonia-24-v41",
     "name": "Cydonia 24B v4.1",
