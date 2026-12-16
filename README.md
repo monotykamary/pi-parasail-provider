@@ -73,6 +73,7 @@ Get your API key at [parasail.io](https://parasail.io/).
 |-------|---------|-----------|-------|------------|-----------|------------|-----------|
 | Deepseek V4 Pro 0813 | 1M | ❌ | Text | 16K | $1.32 | $3.96 | $0.04 |
 | Deepseek V41 Flash 1017 | 1M | ❌ | Text | 16K | $0.30 | $1.20 | $0.01 |
+| Deepseek V41 Flash 1214 | 1M | ❌ | Text | 16K | $0.15 | $0.60 | $0.00 |
 | Glm 53 Flash | 1M | ❌ | Text | 16K | $0.15 | $0.50 | $0.03 |
 | Kimi K2.6 | 262K | ✅ | Text + Image | 16K | $0.75 | $3.50 | $0.16 |
 | Kimi K3 | 1M | ✅ | Text + Image | 16K | $3.00 | $15.00 | $0.30 |
