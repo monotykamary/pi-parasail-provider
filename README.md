@@ -71,15 +71,6 @@ Get your API key at [parasail.io](https://parasail.io/).
 
 | Model | Context | Reasoning | Input | Max Output | Input $/M | Output $/M | Cache $/M |
 |-------|---------|-----------|-------|------------|-----------|------------|-----------|
-| Deepseek V4 Pro 0813 | 1M | ❌ | Text | 16K | $1.32 | $3.96 | $0.04 |
-| Deepseek V41 Flash 1017 | 1M | ❌ | Text | 16K | $0.30 | $1.20 | $0.01 |
-| Deepseek V41 Flash 1214 | 1M | ❌ | Text | 16K | $0.15 | $0.60 | $0.00 |
-| Glm 53 Flash | 1M | ❌ | Text | 16K | $0.15 | $0.50 | $0.03 |
-| Kimi K2.6 | 262K | ✅ | Text + Image | 16K | $0.75 | $3.50 | $0.16 |
-| Kimi K3 | 1M | ✅ | Text + Image | 16K | $3.00 | $15.00 | $0.30 |
-| Kimi K31 Pro | 1M | ❌ | Text | 16K | $2.00 | $10.00 | $0.20 |
-| Minimax M31 Flash | 1M | ❌ | Text | 16K | $0.15 | $0.60 | $0.01 |
-| Qwen3p6 35b A3b | 262K | ❌ | Text + Image | 16K | $0.10 | $0.90 | $0.03 |
 
 *Pricing fetched live from [Parasail's pricing API](https://www.saas.parasail.io/api/v1/prices/serverlessEndpoints). Prices are per million tokens and subject to change.*
 
