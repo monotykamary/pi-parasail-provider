@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import { mkdtemp, readFile, rm } from 'node:fs/promises';
+import { mkdir, mkdtemp, readFile, rm, writeFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -13,8 +13,17 @@ process.env.PI_CODING_AGENT_DIR = home;
 globalThis.fetch = async () => new Response('', { status: 503 });
 let session;
 try {
+  // Keep the offline transport probe usable when the upstream catalog is empty.
+  if (JSON.parse(await readFile(join(root, 'models.json'), 'utf8')).length === 0) {
+    await mkdir(join(home, 'cache'), { recursive: true });
+    await writeFile(join(home, 'cache', 'parasail-models.json'), JSON.stringify([{
+      id: "cached-chat", name: "Cached Chat", reasoning: false, input: ["text"],
+      cost: { input: 1, output: 1, cacheRead: 0, cacheWrite: 0 },
+      contextWindow: 65536, maxTokens: 4096,
+    }]));
+  }
   const { createAgentSession, DefaultResourceLoader, ModelRuntime, SessionManager, SettingsManager, VERSION } = await import('@earendil-works/pi-coding-agent');
-  assert.equal(VERSION, '1.10.0', 'run compatibility checks against the pinned host');
+  assert.equal(VERSION, '1.12.0', 'run compatibility checks against the pinned host');
   const manifest = JSON.parse(await readFile(join(root, 'package.json'), 'utf8'));
   const hostPackages = ['@earendil-works/pi-ai', '@earendil-works/pi-agent-core', '@earendil-works/pi-coding-agent', '@earendil-works/pi-tui', 'typebox'];
   for (const name of hostPackages) {
@@ -65,7 +74,7 @@ try {
     modelCount += models.length;
   }
   await session.extensionRunner.emit({ type: 'session_shutdown' });
-  assert.deepEqual(errors, [], 'startup and shutdown handlers must work with Pi 1.10.0 contexts');
+  assert.deepEqual(errors, [], 'startup and shutdown handlers must work with Pi 1.12.0 contexts');
   console.log(`${manifest.name}: Pi ${VERSION} loader, manifest, session startup, and ${modelCount} models OK`);
 } finally {
   session?.dispose();

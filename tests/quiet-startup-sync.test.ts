@@ -13,7 +13,13 @@ import fs from "node:fs";
 import os from "node:os";
 import path from "node:path";
 import { keyFingerprint, syncLockPath, syncMetaPath } from "../sync-policy";
-import embeddedModels from "../models.json" with { type: "json" };
+
+// An empty provider catalog is a cache miss, even with a recent timestamp.
+const cachedModels = [{
+  id: "cached-chat", name: "Cached Chat", reasoning: false, input: ["text"],
+  cost: { input: 1, output: 1, cacheRead: 0, cacheWrite: 0 },
+  contextWindow: 65536, maxTokens: 4096,
+}];
 
 // ─── Provider specifics ───────────────────────────────────────────────────────
 const PROVIDER_ID = "parasail";
@@ -51,7 +57,7 @@ function setupHome(): void {
   vi.stubEnv("PI_PROVIDER_SYNC_TTL_MS", "");
 }
 
-function writeCache(ageMs: number, models: unknown[] = embeddedModels, fingerprintKey: string | null = KEY): void {
+function writeCache(ageMs: number, models: unknown[] = cachedModels, fingerprintKey: string | null = KEY): void {
   fs.mkdirSync(path.dirname(cachePath), { recursive: true });
   fs.writeFileSync(cachePath, JSON.stringify(models));
   const t = new Date(Date.now() - ageMs);
@@ -172,7 +178,7 @@ describe("quiet startup sync", () => {
 
   it("forces a revalidation when the API key changed, even inside the TTL", async () => {
     setupHome();
-    writeCache(60 * 1000, embeddedModels, "previous-key");
+    writeCache(60 * 1000, cachedModels, "previous-key");
     const fetch = stubFetch();
     const ext = await loadExtension();
     await ext.startSession();
@@ -182,7 +188,7 @@ describe("quiet startup sync", () => {
 
   it("revalidates once when the cache predates the sync sidecar (older extension version)", async () => {
     setupHome();
-    writeCache(60 * 1000, embeddedModels, null);
+    writeCache(60 * 1000, cachedModels, null);
     const fetch = stubFetch();
     const ext = await loadExtension();
     expect(ext.registrations[0].models.length).toBeGreaterThan(0); // old cache is still served
@@ -255,7 +261,7 @@ describe("quiet startup sync", () => {
     const fetch = stubFetch();
     const ext = await loadExtension();
     // Another pi process revalidated after this one started.
-    const refreshed = [...embeddedModels, { ...embeddedModels[0], id: LIVE_ONLY_ID }];
+    const refreshed = [...cachedModels, { ...cachedModels[0], id: LIVE_ONLY_ID }];
     fs.writeFileSync(cachePath, JSON.stringify(refreshed));
     await ext.startSession();
     await vi.waitFor(() => expect(hasLiveModel(ext.registrations.at(-1))).toBe(true));
